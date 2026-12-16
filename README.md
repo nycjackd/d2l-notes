@@ -1,4 +1,9 @@
-# Dive into Deep Learning — pytorch notebooks
+# D2L Notes
+
+These are my notes from the d2l course.
+
+
+## Dive into Deep Learning — pytorch notebooks
 
 These are the executed pytorch notebooks from the book. Computed outputs and the
 figures referenced by the notebooks are included. The matching `d2l` source and
@@ -6,7 +11,7 @@ pinned environments are included as well.
 
 The latest source is at <https://github.com/smolix/d2l-neu>.
 
-## CPU setup (recommended first)
+### CPU setup (recommended first)
 
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then run:
 
@@ -19,7 +24,7 @@ on top of PyTorch: for them use `pylock.lm-cpu.toml` (or `pylock.lm-gpu.toml`)
 in a separate venv, e.g. `uv venv --python 3.12 .venv-lm`, then
 `VIRTUAL_ENV=.venv-lm uv pip sync pylock.lm-cpu.toml`.
 
-## NVIDIA GPU setup
+### NVIDIA GPU setup
 
 On Linux/x86-64 with a compatible NVIDIA driver, replace the CPU lock above:
 
